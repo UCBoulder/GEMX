@@ -884,7 +884,7 @@ total_tm = total_tm + end_total_tm - start_total_tm
       read(115,*) dumchar
       read(115,*) iput,iget,ision,peritr,iflr,imid_plane,xmid_plane,zmid_plane
       read(115,*) dumchar
-      read(115,*) ielectron,q,nplot,xnplt
+      read(115,*) ielectron,nplot,xnplt
       read(115,*) dumchar
       read(115,*) coll_prim,coll_seco
       read(115,*) dumchar
