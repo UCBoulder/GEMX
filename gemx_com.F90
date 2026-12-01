@@ -70,7 +70,7 @@ real(8),dimension(:,:,:),allocatable :: jpar
 
 real(8),dimension(:,:),allocatable :: bmag,gbtor,gbx,gbz,gnuobx,gnuoby,gupae0,xforw,zforw,zbackw,xbackw,den2d1,den2d2,dden2d
 real(8),dimension(:,:,:),allocatable :: dnedx,dnedy,dupadx,dupady
-real(8),dimension(:,:),allocatable :: gn0i,gt0i,gn0e,gt0e,gcptex,gcptez,gcpnex,gcpnez, hit_div
+real(8),dimension(:,:),allocatable :: gn0i,gt0i,gn0e,gt0e,gcptex,gcptez,gcpnex,gcpnez,hit_div,hit_t_temp,nc_counts
 
 !     variables for tracing a grid (i,j) along field lien to the neighboring planes
 integer,dimension(:,:),allocatable :: ileft,jleft,iright,jright
