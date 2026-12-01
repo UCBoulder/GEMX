@@ -10,7 +10,7 @@
       REAL(8) :: wx0,wx1,wy0,wy1,wz0,wz1,dum,vxdum,vzdum,dum1,vzetadum,psiparticle,phi_particle,wkk,dldzetabp,ebparp,dzetab
       INTEGER :: m,i,j,k,l,n,k_plus_1,kk,ll_plus_1,ll,nb,nb_temp=10
       REAL(8) :: rhog,vfac,kapxp,kapzp,vpar,pidum,kaptxp,kapnxp,kaptzp,kapnzp,xnp,bdcurlbp
-      REAL(8) :: b,th,r,enerb,qr,ter,x,z,zeta,bstar,drtemp,dztemp
+      REAL(8) :: b,th,r,enerb,qr,ter,x,z,zeta,bstar,drtemp,dztemp,tee
       REAL(8) :: xt,zt,xdot,zdot,zetadot,xdt,ydt,pzdot,edot,pzd0,vp0
       REAL(8) :: dbdxp,dbdzp,bfldp,bfldxp,bfldzp,bfldzetap,vcurlbdotE,dbdzetap=0
       REAL(8) :: rhox(4),rhoy(4),psp,pzp,curlbp(3),Bstar3(3),tempb(60)
