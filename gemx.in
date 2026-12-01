@@ -14,6 +14,9 @@
 'ielectron  nplot   xnplt'
 1	       	  100      1
 
+'coll_prim     coll_seco'
+1                1
+
 'cut    amp(0.01)    tor	Bu'
  1.0     1.e-5        	1. 	1
 
